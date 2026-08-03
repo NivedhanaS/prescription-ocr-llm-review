@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+storage/*.db
+.streamlit/secrets.toml
+.pytest_cache/
+*.egg-info/
